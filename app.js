@@ -1449,9 +1449,10 @@
     alt: 'All delegates posing beneath the Hikvision towers behind the 2024 HikTech Star Tour banner',
     badge: '2024 HikTech Star Tour · Hangzhou, China',
     title: 'Hikvision Tech Star Tour',
-    lead: 'A technology tour in Hangzhou, China, with a headquarters visit, product workshops and the Tech Star Gala.',
+    lead: 'At Hikvision’s Tech Star Tour 2024 in Hangzhou, China, Hasan was called on stage and recognised alongside technology partners from around the world, receiving a medal for the work behind Smart Soft’s partnership with the brand. The tour included a headquarters visit, product workshops and the Tech Star Gala.',
     facts: [
       { label: 'Recognition', value: 'HikTech Ambassador 2024' },
+      { label: 'Partner status', value: 'Hikvision distributor (Smart Soft Limited)' },
       { label: 'Location', value: 'Hangzhou, China' },
       { label: 'Workshop topic', value: 'Access control in real installations' }
     ]
@@ -1494,15 +1495,18 @@
     },
     {
       id: 'hasan',
+      layout: 'people-file', // rendered by hasan-profile.js
       name: 'Hasan Mahmud',
       designation: 'Managing Director',
-      companies: ['Smart Soft Limited'],
+      companies: ['Smart Soft Limited', 'Quantum Ventures Limited'],
       photo: './assets/img/member-hasan.jpg',
-      summary: 'Building software for education, enterprise and digital services from Dhaka.',
+      summary: 'In IT since 2013. Founder and Managing Director of Smart Soft Limited, and Managing Director of Quantum Ventures Limited since December 2025.',
       years: '13+',
-      yearsCaption: 'years in software, data and digital transformation',
-      bio: 'Hasan Mahmud is a technology entrepreneur and business development leader with over 13 years of experience in the IT and software industry. As Founder and Managing Director of Smart Soft Limited, he leads strategic business development, software architecture, and public-private digital partnerships nationwide. He is active in Bangladesh’s ICT ecosystem through BASIS and currently serves on its Standing Committee on Startups.',
+      yearsCaption: 'years in IT, software and business leadership',
+      bio: 'Hasan Mahmud is an entrepreneurial technology leader with an IT career dating from 2013, spanning IT support, software and data analysis, business development and executive leadership. He is the Founder and Managing Director of Smart Soft Limited, Managing Director of Quantum Ventures Limited and a Director at InterX. Active in Bangladesh’s ICT industry through the BASIS Standing Committee on Startups, he combines product thinking, client engagement and hands-on execution.',
       email: 'hasan@smartsoft.bd',
+      companyEmail: 'managingdirector@quantumventures.ltd',
+      companyEmailLabel: 'Quantum Ventures Email',
       secondaryEmail: 'hasan.smartsoft@gmail.com',
       linkedin: 'https://www.linkedin.com/in/hasanzohan/',
       facebook: 'https://facebook.com/mahmudzohan',
@@ -1516,9 +1520,9 @@
         'Digital transformation'
       ],
       stats: [
-        { value: '13+', label: 'Years of professional experience' },
-        { value: '6+', label: 'Years leading Smart Soft' },
-        { value: '4', label: 'Companies led as MD or Director' }
+        { value: '2013', label: 'In IT since' },
+        { value: '2020', label: 'Founded Smart Soft' },
+        { value: '4', label: 'Leadership seats: Smart Soft, Quantum Ventures, InterX and BASIS' }
       ],
       experience: [
         {
@@ -1531,9 +1535,14 @@
           ]
         },
         {
-          period: 'Present',
+          period: 'Dec 2025 – Present',
           org: 'Quantum Ventures Limited',
-          roles: [{ title: 'Managing Director' }]
+          roles: [{ title: 'Managing Director', sub: 'Gulshan, Dhaka' }],
+          points: [
+            'Leads company strategy, operations and the multidisciplinary team across AI, cybersecurity and venture building.',
+            'Drives business development, strategic partnerships and enterprise and government engagement.',
+            'Steers delivery of digital transformation, product and fintech solutions for clients.'
+          ]
         },
         {
           period: 'Jun 2020 – Present',
@@ -1552,20 +1561,21 @@
         {
           period: '2013 – 2015',
           org: 'Save the Children in Bangladesh',
-          roles: [{ title: 'IT Support, Radio Kolorob' }]
+          roles: [{ title: 'IT Support, Radio Kolorob' }],
+          points: ['Started his IT career in technical support for Radio Kolorob, a Save the Children programme.']
         }
       ],
       expertise: [
-        'Technology & software leadership',
+        'Executive leadership',
+        'Business development',
         'Digital transformation',
-        'Business development & strategic partnerships',
-        'Payment gateway integration',
-        'Enterprise & government solutions',
-        'Startup & SME ecosystem',
-        'Web & mobile development',
-        'Product & solution strategy',
-        'Data analysis & reporting',
-        'Client, stakeholder & team management'
+        'Product strategy',
+        'Education technology',
+        'Fintech integration',
+        'Software & data',
+        'Startup ecosystem',
+        'Project delivery',
+        'Stakeholder management'
       ],
       areasOfWork: [
         'Education management and automation platforms',
@@ -1576,8 +1586,8 @@
         'Partnerships, implementation and after-sales support'
       ],
       directorships: [
-        { role: 'Managing Director', org: 'Quantum Ventures Limited', period: 'Present' },
-        { role: 'Managing Director', org: 'Smart Soft Limited', period: '2024 – Present' },
+        { role: 'Managing Director', org: 'Quantum Ventures Limited', period: 'Dec 2025 – Present' },
+        { role: 'Managing Director', org: 'Smart Soft Limited', period: 'Feb 2024 – Present' },
         { role: 'Director', org: 'INTERX LTD.', period: 'Mar 2024 – Present' },
         { role: 'Director', org: 'INTERX DEVELOPERS', period: 'Nov 2024 – Present' }
       ],
@@ -1586,6 +1596,15 @@
         { role: 'Mentor', org: 'National Children’s Task Force (NCTF)', period: '2014 – 2020' },
         { role: 'District Volunteer', org: 'NCTF, Meherpur', period: '2015 – 2020' },
         { role: 'Speaker', org: 'Child Parliament', period: '2014 – 2015' }
+      ],
+      education: [
+        { title: 'Higher Secondary Certificate', detail: 'GPA 5.00 / 5.00 (A+)', period: '2013 – 2014' },
+        { title: 'Secondary School Certificate', detail: 'GPA 5.00 / 5.00 (A+)', period: '2012' }
+      ],
+      languages: [
+        { title: 'Bangla', detail: 'Native' },
+        { title: 'English', detail: 'Professional' },
+        { title: 'Hindi', detail: 'Conversational' }
       ],
       highlights: HASAN_HIGHLIGHTS,
       tour: HASAN_TOUR,
@@ -2159,8 +2178,32 @@
          </section>`
       : '';
 
+    const listColumn = (heading, items) => hasArray(items)
+      ? `<div>
+           <h3 class="text-xl font-bold text-[var(--txt)] mb-3">${heading}</h3>
+           <ul class="border-t border-[var(--line)] divide-y divide-[var(--line)]">
+             ${items.map((it) => `
+               <li class="py-3 flex items-start justify-between gap-4">
+                 <div><b class="block text-sm font-bold text-[var(--txt)]">${it.title}</b><span class="text-xs text-[var(--muted)]">${it.detail}</span></div>
+                 ${hasText(it.period) ? `<time class="chip shrink-0 rounded-full px-2.5 py-0.5 text-[11px] font-semibold text-[var(--ac)]">${it.period}</time>` : ''}
+               </li>
+             `).join('')}
+           </ul>
+         </div>`
+      : '';
+
+    const educationSection = (hasArray(m.education) || hasArray(m.languages))
+      ? `<section class="p-4 sm:p-8 bg-[var(--bg)] border-b border-[var(--line)]">
+           <div class="grid gap-8 md:grid-cols-2">
+             ${listColumn('Education', m.education)}
+             ${listColumn('Languages', m.languages)}
+           </div>
+         </section>`
+      : '';
+
     const contactRows = [
       hasText(m.email) ? { icon: MEMBER_ICONS.email, label: 'Official Email', val: m.email, href: `mailto:${m.email}`, cta: 'Send email', copy: m.email } : null,
+      hasText(m.companyEmail) ? { icon: MEMBER_ICONS.email, label: m.companyEmailLabel || 'Company Email', val: m.companyEmail, href: `mailto:${m.companyEmail}`, cta: 'Send email', copy: m.companyEmail } : null,
       hasText(m.secondaryEmail) ? { icon: MEMBER_ICONS.email, label: 'Direct Email', val: m.secondaryEmail, href: `mailto:${m.secondaryEmail}`, cta: 'Send email', copy: m.secondaryEmail } : null,
       hasText(m.phone) ? { icon: MEMBER_ICONS.phone, label: 'Phone', val: m.phone, href: `tel:${m.phone.replace(/[\s-]/g, '')}`, cta: 'Call now', copy: m.phone } : null,
       isValidUrl(m.whatsapp) ? { icon: MEMBER_ICONS.whatsapp, label: 'WhatsApp', val: m.phone || 'Chat on WhatsApp', href: m.whatsapp, cta: 'Open chat', copy: m.phone || m.whatsapp, external: true } : null,
@@ -2191,7 +2234,9 @@
          </section>`
       : '';
 
-    memberDialogBody.innerHTML = `
+    const usePeopleFile = m.layout === 'people-file' && typeof window.renderPeopleFile === 'function';
+    memberDialog.classList.toggle('qv-dialog', usePeopleFile);
+    memberDialogBody.innerHTML = usePeopleFile ? window.renderPeopleFile(m, { contactRows, icons: MEMBER_ICONS }) : `
       <div class="exec-modal-hero p-5 sm:p-8">
         <button type="button" id="closeMemberDialog" aria-label="Close profile" class="absolute right-3 top-3 sm:right-4 sm:top-4 z-10 grid h-9 w-9 place-items-center rounded-full border border-white/25 bg-white/10 text-white hover:bg-white hover:text-[#0b1f4b] transition">
           <svg class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12"/></svg>
@@ -2231,6 +2276,7 @@
       ${tourAndAlbumModalSection}
       ${expertiseSection}
       ${rolesSection}
+      ${educationSection}
       ${contactSection}
     `;
 
